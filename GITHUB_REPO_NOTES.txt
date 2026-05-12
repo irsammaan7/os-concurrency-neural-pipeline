@@ -1,0 +1,3 @@
+﻿Suggested GitHub description:
+OS course project: pthreads, processes, pipes, and synchronized computation in C.
+

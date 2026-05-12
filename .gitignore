@@ -1,0 +1,16 @@
+﻿# Build
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

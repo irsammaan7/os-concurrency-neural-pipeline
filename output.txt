@@ -1,0 +1,101 @@
+===========================================
+FORWARD PASS 1 - Output Layer Results
+===========================================
+
+Neuron 0: 1.582680
+Neuron 1: 2.232770
+Neuron 2: 3.921090
+Neuron 3: 2.448490
+
+Total Output (Sum): 10.185030
+
+Applying formulas:
+f(x1) = (output^2 + output + 1) / 2 = 57.459933
+f(x2) = (output^2 - output) / 2 = 46.774903
+
+===========================================
+BACKWARD PASS - Propagated Values
+===========================================
+
+Backward signal f(x1) = 57.459933
+Backward signal f(x2) = 46.774903
+
+===========================================
+FORWARD PASS 2 - Using Backward Values
+===========================================
+
+New inputs for second forward pass:
+Input 1: 57.459933 (from f(x1))
+Input 2: 46.774903 (from f(x2))
+
+===========================================
+BACKWARD PASS - Propagated Values
+===========================================
+
+Backward signal f(x1) = 57.459933
+Backward signal f(x2) = 46.774903
+
+===========================================
+FORWARD PASS 2 - Using Backward Values
+===========================================
+
+New inputs for second forward pass:
+Input 1: 57.459933 (from f(x1))
+Input 2: 46.774903 (from f(x2))
+
+===========================================
+BACKWARD PASS - Propagated Values
+===========================================
+
+Backward signal f(x1) = 57.459933
+Backward signal f(x2) = 46.774903
+
+===========================================
+FORWARD PASS 2 - Using Backward Values
+===========================================
+
+New inputs for second forward pass:
+Input 1: 57.459933 (from f(x1))
+Input 2: 46.774903 (from f(x2))
+
+===========================================
+BACKWARD PASS - Propagated Values
+===========================================
+
+Backward signal f(x1) = 57.459933
+Backward signal f(x2) = 46.774903
+
+===========================================
+FORWARD PASS 2 - Using Backward Values
+===========================================
+
+New inputs for second forward pass:
+Input 1: 57.459933 (from f(x1))
+Input 2: 46.774903 (from f(x2))
+
+===========================================
+FORWARD PASS 2 - Output Layer Results
+===========================================
+
+Neuron 0: 107.841809
+Neuron 1: 151.658693
+Neuron 2: 265.289556
+Neuron 3: 166.189395
+
+Total Output (Sum): 690.979453
+
+===========================================
+BACKWARD PASS - Propagated Values
+===========================================
+
+Backward signal f(x1) = 57.459933
+Backward signal f(x2) = 46.774903
+
+===========================================
+FORWARD PASS 2 - Using Backward Values
+===========================================
+
+New inputs for second forward pass:
+Input 1: 57.459933 (from f(x1))
+Input 2: 46.774903 (from f(x2))
+
